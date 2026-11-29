@@ -30,7 +30,7 @@ Each project focuses on different JavaScript concepts, browser APIs, DOM manipul
 | 04 | Array Cardio Day 1 | ✅ Completed |
 | 05 | Flex Panels Image Gallery | ✅ Completed |
 | 06 | Ajax Type Ahead | ✅ Completed |
-| 07 | Array Cardio Day 2 | ⏳ Coming Soon |
+| 07 | Array Cardio Day 2 | ✅ Completed  |
 | 08 | Fun with HTML5 Canvas | ⏳ Coming Soon |
 | 09 | Dev Tools Tricks | ⏳ Coming Soon |
 | 10 | Hold Shift to Check Multiple Checkboxes | ⏳ Coming Soon |
