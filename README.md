@@ -32,7 +32,7 @@ Each project focuses on different JavaScript concepts, browser APIs, DOM manipul
 | 06 | Ajax Type Ahead | ✅ Completed |
 | 07 | Array Cardio Day 2 | ✅ Completed  |
 | 08 | Fun with HTML5 Canvas | ✅ Completed |
-| 09 | Dev Tools Tricks | ⏳ Coming Soon |
+| 09 | Dev Tools Tricks | ✅ Completed |
 | 10 | Hold Shift to Check Multiple Checkboxes | ⏳ Coming Soon |
 | 11 | Custom HTML5 Video Player | ⏳ Coming Soon |
 | 12 | Key Sequence Detection | ⏳ Coming Soon |
